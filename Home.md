@@ -1,1 +1,1 @@
-* [Campaign Design](dungeons)
+* [Campaign Design](Campaigns)
