@@ -1,2 +1,1 @@
-#Design Notes
-* [Dungeon Design](dungeons)
+* [Campaign Design](dungeons)
